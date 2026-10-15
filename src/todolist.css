@@ -60,3 +60,13 @@
 }
 /* A > B  : A 바로 아래 자식 B
 A B    : A 아래 자손 B */
+
+.todo__header {
+    display: flex;
+    justify-content: end;
+    margin-bottom: 12px;
+}
+
+.todo__status {
+    margin-right: 12px;
+}
