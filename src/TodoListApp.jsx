@@ -8,6 +8,7 @@ import TodoHeader from "./components/TodoHeader.jsx"
 import TodoAdder from "./components/TodoAdder.jsx"
 import TodoItem from "./components/TodoItem.jsx"
 import TodoList from "./components/TodoList.jsx"
+import DateApp from './DateApp.jsx'
 
 class Todo {
   constructor(id, text, isCompleted) {
@@ -67,9 +68,15 @@ function TodoListApp() {
       )
     )
   }
+
+  function alldelete(){
+    setTodos([]);
+  }
   return (
     <div className="todo">
-      <TodoHeader />
+      
+      <TodoHeader /><DateApp/>
+      <button onClick={alldelete} className='delete-all-btn'>전체삭제</button>
       <TodoAdder addTodo={addTodo} />
       <TodoList todos={todos} toggleTodo={toggleTodo} deleteTodo={deleteTodo} editTodo={editTodo}/>
     </div>
