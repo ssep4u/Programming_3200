@@ -39,3 +39,4 @@ npm create vite@latest .
   <Link to="/"></Link>
   ```
 - `useNavigate()`
+- 3208 윤성연 1-9 날씨 ★★★★ useEffect, fetch, 외부 API
